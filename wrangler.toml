@@ -1,0 +1,11 @@
+name = "acusa-election-api"
+main = "worker/src/index.js"
+compatibility_date = "2026-12-11"
+
+[[d1_databases]]
+binding = "acusa_election_db"
+database_name = "acusa-election-db"
+database_id = "21960676-565e-4958-a552-b189ff036f3b"
+
+[vars]
+ENVIRONMENT = "development"
